@@ -1,0 +1,65 @@
+const chiefTitles = {
+  CEO: ["Chief Executive Officer", "Chief Education Officer", "Chief Epidemiology Officer", "Chief Experience Officer"],
+  
+  COO: ["Chief Operations Officer", "Chief Operating Officer", "Chief Ops Officer"],
+  
+  CTO: ["Chief Technology Officer", "Chief Transformation Officer", "Chief Treasury Officer", "Chief Talent Officer", "Chief Transportation Officer", "Chief Tax Officer"],
+  
+  CIO: ["Chief Information Officer", "Chief Investment Officer", "Chief Investments Officer", "Chief Investigations Officer", "Chief Insurance Officer", "Chief Innovation Officer", "Chief Inclusion Officer"],
+  
+  CISO: ["Chief Information Security Officer"],
+  
+  CFO: ["Chief Financial Officer", "Chief Finance Officer"],
+  
+  CFPO: ["Chief Financial Planning Officer"],
+  
+  CMO: ["Chief Marketing Officer", "Chief Medical Officer", "Chief Manufacturing Officer", "Chief Merchandising Officer"],
+  
+  CDO: ["Chief Data Officer", "Chief Demand Officer", "Chief Development Officer", "Chief Digital Officer", "Chief Diversity Officer", "Chief Design Officer", "Chief Delivery Officer"],
+  
+  CPO: ["Chief Product Officer", "Chief Production Officer", "Chief People Officer", "Chief Procurement Officer", "Chief Purchasing Officer", "Chief Pharmacy Officer", "Chief Privacy Officer"],
+  
+  CAO: ["Chief Administrative Officer", "Chief Academic Officer", "Chief Accounting Officer", "Chief Actuary Officer", "Chief Analytics Officer"],
+  
+  CHRO: ["Chief Human Resources Officer", "Chief Human Resource Officer"],
+  
+  CHO: ["Chief Hospitality Officer", "Chief Health Officer"],
+  
+  CSO: ["Chief Security Officer", "Chief Sales Officer", "Chief Sourcing Officer", "Chief Service Officer", "Chief Strategy Officer", "Chief Sustainability Officer", "Chief Scientific Officer", "Chief Software Officer"],
+  
+  CQO: ["Chief Quality Officer"],
+  
+  CREO: ["Chief Real Estate Officer"],
+  
+  CBO: ["Chief Brand Officer", "Chief Business Officer"],
+  
+  CGO: ["Chief Growth Officer", "Chief Governance Officer"],
+  
+  CRO: ["Chief Risk Officer", "Chief Revenue Officer", "Chief Research Officer", "Chief Restructuring Officer"],
+  
+  CAE: ["Chief Audit Executive"],
+  
+  CCO: ["Chief Compliance Officer", "Chief Claims Officer", "Chief Clinical Officer", "Chief Client Officer", "Chief Commercial Officer", "Chief Customer Officer", "Chief Communications Officer"],
+  
+  CCSO: ["Chief Customer Support Officer"],
+  
+  CLO: ["Chief Lending Officer", "Chief Legal Officer", "Chief Logistics Officer", "Chief Learning Officer"],
+  
+  CSCO: ["Chief Supply Chain Officer"],
+  
+  CUO: ["Chief Underwriting Officer"],
+  
+  CNO: ["Chief Nursing Officer"],
+  
+  CPEO: ["Chief Patient Experience Officer"],
+  
+  CHIO: ["Chief Health Information Officer"],
+  
+  CWO: ["Chief Wellness Officer"],
+  
+  CGRO: ["Chief Government Relations Officer"],
+  
+  CGAO: ["Chief Government Affairs Officer"],
+  
+  CCOO: ["Chief Commercial Operations Officer"]
+};

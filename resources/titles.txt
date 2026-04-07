@@ -1,0 +1,234 @@
+default_job_hierarchy = {
+            'Employee': ['Intern', 'Analyst', 'Specialist', 'Consultant', 'Planner', 'Agent', 'Associate', 'Auditor', 'Defender', 'Buyer', 'Scientist', 'Operator', 'Coordinator', 'Accountant', 'Representative', 'Recruiter', 'Designer', 'Inspector', 'MD (Medical Doctor)', 'Officer', 'Secretary', 'Developer', 'Strategist', 'Expert', 'Technician', 'Writer', 'Professor', 'Programmer', 'Operator', 'Producer', 'Administrator', 'Admin', 'Engineer'],
+            'Sr Employee': ['Supervisor', 'Chief', 'Senior', 'Lead', 'Principal', 'Sr'],
+            'Manager': ['Lead', 'Leader', 'Team Lead','Manager', 'Chief', "Mgr", "Mngr",'Architect','Product Owner', 'Applications Owner', 'Business Owner'],
+            'Sr Manager': ['Senior Manager', 'Senior Team Leader', 'Senior Team Lead', 'Sr mngr', 'Sr manager', 'Srmngr', 'Srmanager', 'Assistant Director','Associate Director', 'Executive', 'Senior Executive'],
+            'Director': ['Director', 'Head', 'Principal', 'General manager', 'Executive Director', 'Managing Director', 'Executive', 'Controller', 'Comptroller', 'Treasurer', 'Counsel', 'Deputy Director', 'Senior Director', 'Sr dir', 'Srdir', 'Srdirector', 'Sr director', 'Associate Vice President', 'Assistant Vice President', 'AVP', 'Vice President', 'VP', 'Senior Vice President', 'SVP', 'Executive Vice President', 'EVP', 'President', 'Superintendent'],
+            'C Level': ['Chief Communications Officer', 'Chief Business Officer', 'Chief Engineering Officer', 'Chief Analytics Officer', 'Chief Information Officer', 'CIO', 'Chief Information Security Officer', 'CISO', 'Chief Security Officer', 'CSO', 'Chief Technology Officer', 'CTO', 'Chief Operations Officer', 'COO', 'Chief Executive Officer', 'CEO', 'Chief Administrative Officer', 'CAO', 'Chief Human Resources Officer', 'CHRO', 'Chief Finance Officer', 'Chief Financial Officer', 'CFO', 'Chief Marketing Officer', 'CMO', 'Chief Product Officer', 'CPO', 'Chief Demand Officer', 'CDO', 'Chief Development Officer', 'Chief Digital Officer', 'Chief Data Officer', 'Chief Brand Officer', 'CBO', 'Chief Accounting Officer', 'CAO', 'Chief Revenue Officer', 'CRO', 'Chief Investment Officer', 'Chief Financial Planning Officer', 'CFPO', 'Chief Risk Officer', 'CRO', 'Chief Audit Executive', 'CAE', 'Chief Treasury Officer', 'CTO', 'Chief Compliance Officer', 'CCO', 'Chief Tax Officer', 'Chief Customer Officer', 'CCO', 'Chief Client Officer', 'CLO', 'Chief Customer Support Officer', 'CCSO', 'Chief Service Officer', 'CSO', 'Chief Talent Officer', 'Chief People Officer', 'CPO', 'Chief Human Resource Officer', 'CHRO', 'Chief Talent Officer', 'Chief Commercial Officer', 'CCO', 'Chief Sales Officer', 'Chief Operating Officer', 'Chief Operation Officer', 'Chief Ops Officer', 'Chief Logistics Officer', 'CLO', 'Chief Supply Chain Officer', 'CSCO', 'Chief Transportation Officer', 'Chief Insurance Officer', 'Chief Risk Officer', 'CRO', 'Chief Underwriting Officer', 'CUO', 'Chief Claims Officer', 'CCO', 'Chief Actuary Officer', 'Chief Medical Officer', 'CMO', 'Chief Health Officer', 'CHO', 'Chief Clinical Officer', 'CCO', 'Chief Nursing Officer', 'CNO', 'Chief Patient Experience Officer', 'CPEO', 'Chief Health Information Officer', 'CHIO', 'Chief Wellness Officer', 'CWO', 'Chief Pharmacy Officer', 'CPO', 'Chief Epidemiology Officer', 'Chief Academic Officer', 'Chief Education Officer', 'Chief Procurement Officer', 'Chief Sourcing Officer', 'Chief Purchasing Officer', 'Chief Legal Officer', 'CLO', 'Chief Real Estate Officer', 'CREO', 'Chief Manufacturing Officer', 'Chief Production Officer', 'Chief Quality Officer', 'CQO', 'Chief Governance Officer', 'CGO', 'Chief Hospitality Officer', 'CHO'],
+            'Owner': ['Owner', 'Founder', 'Shareholder', 'Co-founder', 'co-owner', 'Partner', 'Board Member', 'Chair', 'Advisor', 'Counsel', 'Chairman']
+        }
+
+default_area_map = {
+          'Business Operations': [
+            'Administration', 'Superintendent', 'Chief', 'Operations', 'Operation', 'Operating', 'Operational', 'General',
+            'Global', 'Generalops', 'Business', 'Ops', 'Businessops', 'Office', 'Administrative', 'Branch',
+            'COO', 'CEO', 'CAO', 'Admin', 'Administrator', 'Head', 'Director', 'Manager', 'Managr', 'Mngr',
+            'Lead', 'President', 'VP', 'SVP', 'Srmanager', 'Srdirector', 'EVP', 'Executive', 'AVP', 'Assistant',
+            'Owner', 'Cofounder', 'Coowner', 'Partner', 'Managing', 'Management', 'Associate', 'Founder', 'Chair',
+            'Cochair', 'Shareholder', 'Member', 'Advisor', 'Counsel', 'Principal', 'Chairwoman', 'Board Chairman',
+            'Proprietor', 'Chancellor', 'Project', 'Program', 'Strategy', 'Planning', 'Compliance', 'Risk',
+            'Process', 'CPO', 'Continuous Improvement', 'Srexecutive', 'Strategic', 'Performance', 'Control',
+            'Supervisor', 'Leader', 'Team Leader', 'Team Lead', 'Vice President'
+          ],
+        
+          'Customer Service': [
+            'Account', 'Aftermarket', 'Service', 'Desk', 'Care', 'Case', 'Client', 'Consumer', 'Customer',
+            'CRM', 'Engagement', 'Relationship', 'CCO', 'CLO', 'CCSO', 'Customer Liaison Officer',
+            'Chief Customer Support Officer', 'Chief Client Officer', 'Chief Customer Officer',
+            'Customer Experience', 'Chief Service Officer', 'Customer Relationship Management',
+            'Customer Relationship', 'Customer Support', 'Helpdesk', 'Product Support', 'Client Relations',
+            'Dispute Resolution', 'Service Delivery', 'Consumer', 'Desktop Support', 'Application Support',
+            'Customer Insights', 'Voice of Customer', 'Service Innovation', 'Help Desk', 'Project Implementation',
+            'Client Relationship', 'Client Relationships', 'Customer Service', 'Complaint Resolution',
+            'Service Operations', 'Customer Success', 'Technical Support', 'Technical Account', 'High-Net-Worth',
+            'High-Touch', 'Support Strategy', 'High-Value', 'Very Important Person', 'CSO', 'Retention',
+            'Call Center', 'Workforce', 'CX', 'User Experience', 'UX', 'Voc', 'Escalations', 'Resolution',
+            'Resolutions', 'Complaint', 'Complaints', 'Implementation', 'Professional Services', 'Deployment',
+            'VIP', 'High Touch', 'Premium', 'High Value', 'White Glove', 'High Net Worth', 'Hightouch',
+            'Highvalue', 'Highnetworth', 'Dedicated', 'Onboarding', 'Training', 'User Adoption',
+            'Product Education', 'Process Improvement', 'Support', 'Contact Center'
+          ],
+        
+          'Education': [
+            'Chief Education Officer', 'Chief Academic Officer', 'Doctor of Philosophy', 'Special Education',
+            'Instructions', 'Education', 'Visiting Professor', 'Graduate Student', 'Graduation',
+            'Student Activities', 'Adjunct Faculty', 'PE Curriculum', 'Physical Education', 'Adjunct Instructor',
+            'Libraries', 'Coaching', 'Vice Chancellor', 'K-12', 'Academic Planning', 'Subject-Specific',
+            'Science Technology Engineering Mathematics', 'CAO', 'CEO', 'Education', 'School', 'Academic',
+            'Academy', 'Curriculum', 'Guidance', 'Registrar', 'Admissions', 'College', 'Enrollment', 'Curation',
+            'Museum', 'Curator', 'Exhibit', 'Collections', 'Instruction', 'Training', 'Instructor',
+            'Instructional', 'Learning', 'Teaching', 'Teacher', 'Lector', 'Trainer', 'Workforce Development',
+            'Professional Development', 'Early Childhood', 'Elementary', 'Childcare', 'Child Care', 'Preschool',
+            'Child Development', 'Montessori', 'Intervention', 'Faculty', 'Professor', 'Lecturer', 'Graduate',
+            'Subject Matter Expert', 'SME', 'Department Chair', 'Athletics', 'Athletic', 'Coach', 'Physical',
+            'Strength', 'Conditioning', 'Sports', 'Psychologist', 'Sport', 'Intramural', 'Leadership',
+            'Administration', 'Principal', 'Superintendent', 'Dean', 'Program Technician', 'Trustee', 'Affairs',
+            'Library', 'Librarian', 'Libraries', 'Archivist', 'Cataloging', 'Provost', 'Chancellor',
+            'Board Of Trustees Member', 'Autism', 'Adaptive', 'Phd', 'Doctoral', 'Career', 'Residential Life',
+            'International', 'Student', 'K 12', 'K12', 'Subject Specific', 'Paeducator', 'Educator', 'Science',
+            'Kindergarten', 'STEM', 'Literacy', 'Reading', 'Math', 'Technology Integration'
+          ],
+        
+            'Finance': [
+            'Financial', 'Non-Performing Loans', 'NPLs', 'Funds', 'Fund', 'Funding', 'Accounting', 'Banking', 'Cash', 'Finance', 'Procurement',
+            'Revenue', 'Assets', 'Budget', 'Credit', 'FP', 'Insurance', 'Purchasing', 'Tax', 'Audit', 'Compliance',
+            'Portfolio', 'Wealth', 'Auditor', 'Accountant', 'Accounts Payable Manager', 'Accounts Receivable Manager',
+            'Controller', 'Comptroller', 'Treasurer', 'Treasury', 'CFO', 'CRO', 'CIO', 'CAO', 'CFPO', 'CAE',
+            'Chief Treasury Officer', 'CTO', 'CCO', 'Credits', 'Taxes', 'Financier', 'Clerk', 'Billing', 'CPA',
+            'Risk', 'Control', 'Internal Controls', 'Research', 'Analysis', 'FPA', 'Planning', 'Advising', 'Commercial',
+            'Private Client Advisor', 'Investment', 'Investments', 'Asset', 'Investor', 'Loans', 'Bookkeeping', 'Bookkeeper',
+            'Payroll', 'Payrolls', 'Collections', 'Collection', 'Brokerage', 'Trader', 'Broker', 'Bank', 'Mortgage', 'Banker',
+            'Actuarial', 'Chief Financial Officer', 'Chief Finance Officer', 'Chief Revenue Officer', 'Chief Risk Officer',
+            'Financial Research', 'Chief Audit Executive', 'Chief Audit Officer', 'Financial Planning', 'Finance Planning',
+            'Financial Risk', 'Chief Financial Planning Officer', 'Chief Tax Officer', 'Finance Control',
+            'Chief Investment Officer', 'Certified Public Accountant', 'Financial Control', 'Financial Analysis',
+            'Chief Accounting Officer', 'Chief Compliance Officer', 'Chartered Public Accountant', 'Risk Control', 'PCA',
+            'Portfolio Manager', 'Mortgage Underwriter', 'FP&A', 'FP & A', 'Investor Relations'
+          ],
+        
+          'Governance': [
+            'Chief Governance Officer', 'Stakeholder Relations', 'Chief Risk Officer', 'Chief Compliance Officer',
+            'Government', 'Public Policy', 'Board Governance', 'SEO', 'Shareholder Governance',
+            'Environmental Social Governance', 'Corporate Social Responsibility', 'Chief Ethics Compliance Officer',
+            'CGO', 'Governance', 'Corporate', 'Regulatory Affairs', 'Compliance', 'CCO', 'CRO', 'Government Affairs',
+            'Policy', 'Board Secretary', 'Board Relations', 'Risk', 'ESG', 'Sustainability', 'CSR', 'Ethics', 'CECO',
+            'Whistleblower', 'Ethical Standards', 'Investor Relations', 'Shareholder Engagement Officer',
+            'Stakeholder', 'Investor Liaison'
+          ],
+        
+          'HR': [
+            'HR', 'Human Resources', 'Staff', 'Staffing', 'Talent', 'Benefit', 'Career Development', 'Personnel',
+            'National Search', 'Hire', 'Hiring', 'Organizational', 'Compensation', 'Recruiter', 'Sourcing', 'CPO',
+            'Chief Human Resource Officer', 'CHRO', 'CTO', 'HRIS', 'Human Resource Information System', 'HRBP',
+            'Recruiting', 'Recruitment', 'Labor', 'Advisor', 'Dispute Resolution', 'Workplace', 'Benefits', 'Payroll',
+            'Rewards', 'Learning', 'Training', 'LD', 'OD', 'Change', 'Leadership', 'Culture', 'Performance', 'People',
+            'Workforce', 'Diversity', 'Inclusion', 'DI', 'Equality Program', 'Employee', 'Employees', 'Corporate',
+            'Chief People Officer', 'Employee Relations', 'Workplace Relations', 'Employee Concerns', 'Career', 'Reward',
+            'Talent Acquisition', 'TA', 'Corporate Trainer', 'D & I', 'D&I', 'L&D', 'L & D', 'Organizational Development', 'OD'
+          ],
+        
+          'Hospitality': [
+            'Hospitality', 'CHO', 'Hotel', 'Hotels', 'General', 'Operations', 'Front Office', 'Director Of Rooms',
+            'Rooms', 'Resort', 'Resorts', 'Guest', 'Food', 'Beverage', 'Restaurant', 'Bar', 'Catering', 'Sommelier',
+            'Banquet', 'Event', 'Events', 'Wedding', 'Conference', 'Housekeeping', 'Housekeeper', 'Facility', 'Cleaning',
+            'Laundry', 'Concierge', 'VIP Services', 'VIP', 'Customer Experience', 'Receptionist', 'Reception', 'Casino',
+            'Casinos', 'Gaming', 'Game', 'Games', 'Pit Boss', 'PitBoss', 'Slot', 'Croupier', 'Spa', 'Wellness', 'Fitness',
+            'Beauty', 'Travel', 'Tour', 'Cruise', 'Destination', 'Revenue', 'Digital', 'Public Relations', 'Training',
+            'HR', 'Human Resources', 'Onboarding'
+          ],
+        
+          'IT': [
+            'SW', 'IAM', 'Access', 'Server', 'Middleware', 'End-User Computing', 'End User Computing', 'NOC Incident',
+            'NOC', 'Sharepoint', 'Field Server', 'ITS', 'Information', 'Digital Support', 'Solutions Architecture',
+            'Service Support', 'Service Desk', 'Delivery', 'Business Analyst', 'TR', 'Test', 'Release', 'Product',
+            'Information Services', 'Websphere', 'Hosting', 'ServiceNow', 'Research Computing Services', 
+            'Developing', 'Programming', 'Database', 'IT', 'Software', 'Cloud', 'AI', 'BI', 'ITIL', 'Site Reliability',
+            'Devsecops', 'Application', 'App', 'ICT', 'SRE', 'Developer', 'Scrum Master', 'Programmer', 'DBA', 'Architect',
+            'DBM', 'Chief Information Officer', 'CIO', 'CTO', 'Python', 'Java', 'Oracle', 'NET', 'HTML', 'Servers',
+            'Front End', 'Back End', 'Full Stack', 'Frontend', 'Backend', 'Fullstack', 'Technology', 'Technical',
+            'System', 'Project', 'Animation', 'Multimedia', 'ASIC', 'Layout Designer', 'CAD', 'Drafting', 'Processing',
+            'Data', 'Storage', 'DB', 'Business Intelligence', 'Computer', 'Desktop', 'Help Desk', 'User Support Technician',
+            'SAP', 'ERP', 'Design', 'Graphic', 'Creative', 'Game', 'Hardware', 'Computers', 'Electronics', 'Electronic',
+            'RD', 'IS', 'Information Systems', 'Infrastructure', 'Enterprise', 'Artificial Intelligence',
+            'Machine Learning', 'ML', 'Deep Learning', 'LLM', 'AIML', 'Network', 'Cyber', 'Cybersecurity', 'Vulnerability',
+            'Threat', 'Malware', 'Security', 'Information Protection', 'Access Control', 'Identity', 'Risk',
+            'Incident Response', 'Resilience', 'Fraud', 'CERT', 'Secops', 'SOC', 'CISO', 'CIS Officer', 'LAN',
+            'Product QA', 'Quality', 'Wireless', 'RF', 'Radio Frequency', 'Web', 'Devops', 'Embedded',
+            'Telecommunications', 'Functional', 'Integration', 'Telecom', 'Voip', 'Field Service',
+            'Information Architecture', 'User Experience', 'UX', 'Usability', 'Webmaster', 'SQL', 'CSS', 'Javascript',
+            'EDI', 'Digital Platform', 'Development', 'Data Center', 'Big Data', 'Data Science',
+            'Chief Information Security Officer', 'Information and Communications Technology',
+            'Site Reliability Engineering', 'SRE', 'Dev Ops', 'Site', 'Website', 'Data Governance', 'Identity Access',
+            'CIS Officer', 'Security Operations', 'LAN', 'Quality Assurance', 'Mobile App', 'Solutions Architect',
+            'Front-End', 'Web Design', 'Webdesign', 'Information Technology', 'C++', 'Rust', 'Security Operations Center',
+            'Data Privacy', 'IS', 'Layout Design', 'Data Scientist', 'HelpDesk', 'Games', 'Gaming', 'Art', 'R&D',
+            'R & D', 'AI/ML', 'AI / ML', 'Engineering', 'Networking', 'Datacenter', 'Systems'
+          ],
+        
+          'IT CyberSecurity': [
+            'IAM', 'Access', 'Cyber', 'Cybersecurity', 'Vulnerability', 'Threat', 'Malware', 'IS', 'Security', 'Information Protection',
+            'Data Privacy', 'Data Governance', 'Access Control', 'Identity', 'Risk', 'Incident Response', 'Resilience',
+            'Fraud', 'CERT', 'Secops', 'SOC', 'CISO', 'CIS Officer', 'InfoSec', 'Network Security'
+          ],
+        
+          'Insurance': [
+            'Underwriting', 'Processing', 'Policy', 'Servicing', 'Actuarial', 'Fraud', 'Investigation', 'Innovation',
+            'Administration', 'Business Development', 'CIO', 'CRO', 'CCO', 'CAO', 'Insurance', 'Underwriter', 'Risk',
+            'CUO', 'Actuary', 'Predictive', 'Modeler', 'Modeling', 'Compliance', 'Antifraud', 'SIU', 'Investigator',
+            'Investigations', 'Reinsurance', 'Product', 'Claims', 'Policyholder', 'Member Services', 'Product Strategy',
+            'CIO', 'Product Development', 'Anti-Fraud', 'AntiFraud'
+          ],
+        
+          
+            'Legal': [
+            'CLO', 'CCO', 'Chief Counsel', 'Chief Risk Officer', 'CRO', 'General Counsel', 'Corporate Counsel',
+            'In House Counsel', 'Inhouse Counsel', 'Legislative Counsel', 'Legal', 'Lawyer', 'Patent', 'Trademark',
+            'Contract', 'Litigation', 'Mediator', 'Arbitration', 'Workplace Investigator', 'DPO', 'GDPR', 'Attorney',
+            'Law', 'Financial Regulation', 'Banking Finance Counsel', 'Judge', 'Regulatory', 'Compliance', 'IP',
+            'Patents', 'Dispute Resolution', 'Employment', 'Labor', 'Contracts', 'Commercial', 'Privacy',
+            'Data Protection', 'Real Estate', 'Property', 'Government', 'Contract', 'Public Sector', 'Trademark',
+            'Tax Attorney', 'Public Policy Lawyer', 'Business Law', 'Patents', 'CLO', 'Chief Risk Officer',
+            'Regulatory Affairs', 'IP Counsel', 'Labor Relations', 'Law', 'Intellectual Property'
+          ],
+        
+          'Manufacturing': [
+            'CMO', 'CPO', 'Chief Quality Officer', 'CQO', 'Manufacturing', 'Production', 'Machine', 'Process',
+            'Industrial', 'Six Sigma Black Belt', 'Quality Control', 'Quality Assurance', 'QA', 'Compliance', 'QC',
+            'Supplier Quality', 'Plant', 'Factory', 'Operations', 'Assembly', 'Control', 'Maintenance', 'Reliability',
+            'Equipment', 'Automation', 'Robotics', 'Mechatronics', 'Controls', 'PLC', 'Programmable Logic Controller',
+            'Lean', 'Continuous Improvement', 'Operational Excellence', 'Kaizen', 'Value Stream', 'Packaging',
+            'Safety', 'Mechanic', 'Assembly Line', 'Quality', 'Machinery'
+          ],
+        
+          'Marketing': [
+            'E-commerce', 'Media', 'Demand', 'Marketing', 'Paid Search', 'Event', 'Events', 'Content', 'Brand',
+            'SEO', 'Customer Experience', 'Digital', 'Account', 'Advertising', 'Search Engine Optimization',
+            'Media Relations', 'Buyer Buying', 'Relationship', 'Engagement', 'Social Media', 'Communications',
+            'Customer Success', 'Category', 'Product', 'Insights', 'Chief Demand Officer', 'CMO', 'CBO', 'CDO',
+            'PPC', 'Market Research', 'Consumer Insights', 'Competitive Intelligence', 'Marcom', 'Public Relations',
+            'Media Planning', 'Creative', 'Lead Acquisition', 'Generation', 'Growth', 'Performance', 'Sponsorships',
+            'Sponsorship', 'Trade Show', 'Experiential', 'CRM', 'Loyalty Program', 'E Commerce', 'Ecommerce',
+            'Online', 'Conversion Optimization', 'Merchandising', 'Retail'
+          ],
+        
+          'Medical and Health': [
+            'CMO', 'CHO', 'CCO', 'CNO', 'CPEO', 'CHIO', 'Chief Wellness Officer', 'CWO', 'CPO', 'CEO', 'Medical',
+            'Health', 'Healthcare', 'Clinical', 'Practice', 'Hospital', 'Medicine', 'Clinic', 'Care', 'Physician',
+            'Practitioner', 'Nurse', 'RN', 'Physical', 'Therapist', 'Patient', 'RD', 'Biomedical', 'Research',
+            'Epidemiology', 'Epidemiologist', 'Disease', 'Laboratory', 'Diagnostics', 'Diagnostic', 'Radiologic',
+            'Pharmacy', 'Pharmaceutical', 'Pharmaceuticals', 'Pharmacist', 'Mental', 'Behavioral', 'Psychiatrist',
+            'Psychologist', 'Social', 'Addiction', 'Allied', 'Professions', 'Pathologist', 'Respiratory', 'Audiologist',
+            'Dietitian', 'Chiropractor', 'Equipment', 'Nursing', 'Caregiving', 'Aide', 'Emergency', 'Trauma',
+            'Paramedic', 'EMT', 'Surgeon', 'Digital', 'EMR', 'Telemedicine', 'Wellness', 'R&D', 'R & D'
+          ],
+        
+          'Procurement Purchasing': [
+            'CPO', 'CSO', 'Purchasing', 'Procurement', 'Category', 'Sourcing', 'Vendor', 'Supplier Relationship'
+          ],
+        
+          'Real Estate': [
+            'Real Estate', 'CREO', 'Property', 'Facility', 'Leasing', 'Lease', 'Broker', 'Realtor', 'Brokerage',
+            'Compliance', 'Investment', 'Portfolio', 'Acquisition', 'Valuation', 'Commercial', 'Appraiser',
+            'Transaction', 'Closing', 'Escrow', 'Title Officer', 'Contract', 'Land', 'Tenant Relations', 'Community',
+            'Workplace', 'Facilities', 'Construction', 'Development', 'Zoning', 'Section 8 Coordinator', 'Housing',
+            'Affordable', 'Contract Negotiator', 'Site Acquisition', 'Public Housing', 'Land Use'
+          ],
+        
+          'Sales': [
+            'Sales', 'Promotions', 'Inside', 'Regional', 'Wholesale', 'Distribution', 'Area', 'Account', 'Local',
+            'Division', 'Territory', 'Chief Commercial Officer', 'CCO', 'CSO', 'Business Development',
+            'Partnership', 'Growth', 'SDR', 'Channel', 'Partner Development', 'Retail', 'Category', 'Consumer',
+            'Presales', 'Revenue', 'CRM', 'Telesales', 'Telemarketing', 'Lead Generation', 'Strategic Account',
+            'Partner Account', 'National Account', 'Enterprise Account', 'Pre-Sales', 'Commercial'
+          ],
+        
+          'Security Services': [
+            'CSO', 'CRO', 'CISO', 'Guard', 'Patrol Officer', 'Security', 'Threat Assessment', 'Cybersecurity', 'IS',
+            'Ethical Hacker', 'SOC', 'Police', 'Policeman', 'Policewoman', 'Fire', 'Crisis Response', 'VIP Security',
+            'Sheriff', 'Detective', 'Federal Agent', 'Crime Scene Investigator', 'Emergency', 'Disaster Recovery',
+            'Incident Response', 'Private Investigator', 'Intelligence Analyst', 'Surveillance', 'Counterintelligence',
+            'Firefighter', 'Fire Safety', 'Fire Marshal', 'Fire Protection Engineer', 'Crowd Management',
+            'Correctional Officer', 'Prison Warden', 'Detention Facility', 'Parole Officer', 'CCTV',
+            'Closed Circuit Television', 'Access Control', 'Alarm', 'Risk', 'Law Enforcement', 'Policing', 'Crisis',
+            'Prevention'
+          ],
+        
+          'Transport and Logistics': [
+            'Supply Chain', 'Warehousing', 'Railroad', 'Postal Services', 'Maritime', 'CLO', 'CSCO', 'CTO',
+            'Chief Operations Officer', 'COO', 'Logistics', 'Transportation', 'Location', 'Demand', 'Inventory',
+            'Fleet', 'Route', 'Trucking', 'Truck', 'Shipping', 'Delivery', 'Last-Mile', 'Distribution', 'Distributor',
+            'Procurement', 'Vendor', 'Sourcing', 'Supplier Relationship', 'Purchasing', 'Import', 'Export', 'Trade',
+            'Customs Broker', 'Freight', 'Cargo', 'Automation', 'Warehouse', 'Transport', 'Last Mile', 'Lastmile',
+            'Delivery', 'Courier', 'Dispatch'
+          ]
+        }
