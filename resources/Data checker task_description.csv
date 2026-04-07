@@ -1,0 +1,30 @@
+,,,
+,#Sub Status (most regular),Update,Description
+,Priority check,1. Compare email and name,Code check if work email matches with a name. All possible forms for comparing email_formats.txt. Can be fuzzy match.
+,Priority check,2. Compare email and company name,The company name should be related to work email domain. Can be fuzzy match. RECHECK if domain doesn't related to company name.
+,ALL,3. Case insensetive,Make code case insensetive
+,ALL,4. Check comments,If requirements mentioned in 'comments' - check comments.
+,"N/A: Country/GEO
+Reject by CC - GEO",5. Location / country,
+,,5.1,"Check location/country column with def map.  geo.txt to recognize correct country. Code should process regions as well.
+RECHECK if location wasn't recognized in default map."
+,,5.2,"""no info"" / ""-"" in location means INVALID, if Geo ≠ any."
+,"N/A: Title/PL Summary
+Return - Title
+Q1: Questionable Title
+
+and everything that 
+is about title...",6. Titles,
+,,6.1.,"Make sure code can understand full and shot form of title. So for Chief Technology Officer in req the CTO should be TRUE too. But from the short form we can accept the full form only if it matches with required Function. short_title.txt 
+Example: job function:Marketing, job levels: C-level: CMO. Then ""Chief Marketing Officer"" is TRUE, but ""Chief Medical Officer"", ""Chief Manufacturing Officer"", ""Chief Merchandising Officer"" - FALSE."
+,,6.2.,"Even if the tilte == ANY, the title position should be anyway. titles.txt. 
+If there are just a job area in the title and no position level, the title is -> INVALID. 
+If there is a position that doesn't recognized by def map -> RECHECK"
+,,6.3.,Titles meet requirements if function and level (both) are suitable.
+,ALL,7. AI,You can connect AI to process difficult requirements (multigrouping: when we have different levels ranges and different keywords and/or job functions for each level). So code can be hybrid with your code logic supported with AI.
+,titles,8. Exclude,Process exclude logic. If title contains exclude keywords -> it's INVALID
+,ALL,9. Just 5 statuses for output,"VALID / INVALID / CANNOT_VERIFY / RECHECK / DUPLICATE.
+- VALID / INVALID - code result should be correct about these data.
+- СANNOT_VERIFY - impossible to check (data in required columns are missed to check).
+- RECHECK - default map doesn't contain enough information for validation.
+- DUPLICATE - a row is considered a duplicate if all its column values are identical to another row. The first occurrence will be processed normally; all subsequent duplicates will be marked as DUPLICATE in the Result column."
