@@ -29,30 +29,3 @@ class TitleValidator:
                 return "INVALID", "Job function mismatch"
 
         return "VALID", "Title matches requirements"
-
-# class TitleValidator:
-#     def __init__(self, short_titles_path: str):
-#         # Мапінг синонімів (можна розширювати)
-#         self.synonyms = {
-#             "customer support": ["customer experience", "customer success", "client service", "customer relations"],
-#             "client services": ["customer experience", "customer success", "client service", "account management"],
-#             "it": ["information technology", "systems", "infrastructure", "technical"]
-#         }
-#
-#     def validate(self, row, req_data: dict):
-#         title = str(row.get('title', '')).lower()
-#         req_func = req_data.get('job_functions', 'any').lower()
-#
-#         if req_func == "any":
-#             return "VALID", ""
-#
-#         # Складаємо список всіх можливих назв функцій (оригінал + синоніми)
-#         allowed_terms = [req_func]
-#         for key, syn_list in self.synonyms.items():
-#             if key in req_func:
-#                 allowed_terms.extend(syn_list)
-#
-#         if any(term in title for term in allowed_terms):
-#             return "VALID", ""
-#
-#         return "INVALID", "Job function mismatch (synonyms checked)"
